@@ -1,0 +1,519 @@
+{
+  "beverages": [
+    "Tea, Earl Grey, hot",
+    "Hot Earl Grey tea",
+    "Tea",
+    "Earl Grey",
+    "hot",
+    "Iced green tea",
+    "Black coffee",
+    "Cold water",
+    "Hot chocolate",
+    "Steaming oolong tea",
+    "Warm chamomile tea",
+    "Espresso shot",
+    "Iced Earl Grey tea",
+    "Sparkling lemonade"
+  ],
+  "qwen": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "d_model": 3584,
+    "n_layers": 28,
+    "mid_layer": 14,
+    "endian_curve": {
+      "0": {
+        "picard_vs_english": 0.1065,
+        "picard_vs_iced_earl_grey": 0.1065,
+        "picard_vs_iced_green_tea": 0.1065,
+        "picard_vs_black_coffee": 0.0713,
+        "picard_vs_cold_water": 0.1245
+      },
+      "1": {
+        "picard_vs_english": 0.3753,
+        "picard_vs_iced_earl_grey": 0.3713,
+        "picard_vs_iced_green_tea": 0.3238,
+        "picard_vs_black_coffee": 0.354,
+        "picard_vs_cold_water": 0.3405
+      },
+      "7": {
+        "picard_vs_english": 0.3674,
+        "picard_vs_iced_earl_grey": 0.3592,
+        "picard_vs_iced_green_tea": 0.3091,
+        "picard_vs_black_coffee": 0.2142,
+        "picard_vs_cold_water": 0.2844
+      },
+      "14": {
+        "picard_vs_english": 0.5065,
+        "picard_vs_iced_earl_grey": 0.4935,
+        "picard_vs_iced_green_tea": 0.4645,
+        "picard_vs_black_coffee": 0.43,
+        "picard_vs_cold_water": 0.4321
+      },
+      "21": {
+        "picard_vs_english": 0.5112,
+        "picard_vs_iced_earl_grey": 0.5114,
+        "picard_vs_iced_green_tea": 0.5277,
+        "picard_vs_black_coffee": 0.5305,
+        "picard_vs_cold_water": 0.4846
+      },
+      "28": {
+        "picard_vs_english": 0.502,
+        "picard_vs_iced_earl_grey": 0.5572,
+        "picard_vs_iced_green_tea": 0.5512,
+        "picard_vs_black_coffee": 0.6907,
+        "picard_vs_cold_water": 0.3741
+      }
+    },
+    "dim_shapes": {
+      "Tea": {
+        "d_model": 3584,
+        "participation_ratio": 138.3,
+        "dims_gt_1sigma": 555,
+        "dims_gt_2sigma": 183,
+        "dims_gt_3sigma": 82,
+        "top_dims_for_50pct_energy": 85,
+        "top_dims_for_80pct_energy": 397
+      },
+      "Earl Grey": {
+        "d_model": 3584,
+        "participation_ratio": 100.9,
+        "dims_gt_1sigma": 689,
+        "dims_gt_2sigma": 174,
+        "dims_gt_3sigma": 46,
+        "top_dims_for_50pct_energy": 132,
+        "top_dims_for_80pct_energy": 621
+      },
+      "hot": {
+        "d_model": 3584,
+        "participation_ratio": 2.3,
+        "dims_gt_1sigma": 23,
+        "dims_gt_2sigma": 15,
+        "dims_gt_3sigma": 11,
+        "top_dims_for_50pct_energy": 1,
+        "top_dims_for_80pct_energy": 2
+      },
+      "Tea, Earl Grey, hot": {
+        "d_model": 3584,
+        "participation_ratio": 115.6,
+        "dims_gt_1sigma": 588,
+        "dims_gt_2sigma": 161,
+        "dims_gt_3sigma": 63,
+        "top_dims_for_50pct_energy": 97,
+        "top_dims_for_80pct_energy": 520
+      },
+      "Hot Earl Grey tea": {
+        "d_model": 3584,
+        "participation_ratio": 45.0,
+        "dims_gt_1sigma": 511,
+        "dims_gt_2sigma": 131,
+        "dims_gt_3sigma": 61,
+        "top_dims_for_50pct_energy": 56,
+        "top_dims_for_80pct_energy": 389
+      }
+    },
+    "composition": {
+      "cos_sum_vs_picard": 0.2788,
+      "cos_sum_vs_english": 0.3758,
+      "cos_tea_vs_picard": 0.3234,
+      "cos_earl_grey_vs_picard": 0.3269,
+      "cos_hot_vs_picard": 0.2757
+    },
+    "logit_lens": {
+      "mid": [
+        {
+          "token": "\u0128",
+          "prob": 0.396
+        },
+        {
+          "token": "\u82e5\u8981",
+          "prob": 0.083
+        },
+        {
+          "token": "\u0168",
+          "prob": 0.0688
+        },
+        {
+          "token": "FromClass",
+          "prob": 0.0185
+        },
+        {
+          "token": "vrouwen",
+          "prob": 0.0174
+        },
+        {
+          "token": "reste",
+          "prob": 0.0112
+        },
+        {
+          "token": "ocalypse",
+          "prob": 0.0077
+        },
+        {
+          "token": "(Have",
+          "prob": 0.0073
+        },
+        {
+          "token": "iferay",
+          "prob": 0.0073
+        },
+        {
+          "token": "ness",
+          "prob": 0.0068
+        }
+      ],
+      "late": [
+        {
+          "token": "icester",
+          "prob": 0.1384
+        },
+        {
+          "token": "(Have",
+          "prob": 0.13
+        },
+        {
+          "token": "Unchecked",
+          "prob": 0.0893
+        },
+        {
+          "token": "DidEnter",
+          "prob": 0.0309
+        },
+        {
+          "token": "malaysia",
+          "prob": 0.0155
+        },
+        {
+          "token": "\u0128",
+          "prob": 0.0137
+        },
+        {
+          "token": "WithTitle",
+          "prob": 0.0137
+        },
+        {
+          "token": "(:,:,",
+          "prob": 0.0129
+        },
+        {
+          "token": "\u016a",
+          "prob": 0.0107
+        },
+        {
+          "token": "tra\u00een",
+          "prob": 0.01
+        }
+      ],
+      "final": [
+        {
+          "token": ".",
+          "prob": 0.8269
+        },
+        {
+          "token": ",",
+          "prob": 0.1119
+        },
+        {
+          "token": "(",
+          "prob": 0.0104
+        },
+        {
+          "token": ":",
+          "prob": 0.0038
+        },
+        {
+          "token": "and",
+          "prob": 0.003
+        },
+        {
+          "token": "\\n",
+          "prob": 0.0023
+        },
+        {
+          "token": "-",
+          "prob": 0.0011
+        },
+        {
+          "token": ".\\n",
+          "prob": 0.0008
+        },
+        {
+          "token": "!",
+          "prob": 0.0008
+        },
+        {
+          "token": "is",
+          "prob": 0.0007
+        }
+      ]
+    }
+  },
+  "mistral": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "d_model": 4096,
+    "n_layers": 32,
+    "mid_layer": 16,
+    "endian_curve": {
+      "0": {
+        "picard_vs_english": 0.0988,
+        "picard_vs_iced_earl_grey": 0.0988,
+        "picard_vs_iced_green_tea": 0.0988,
+        "picard_vs_black_coffee": 0.0976,
+        "picard_vs_cold_water": 0.1027
+      },
+      "1": {
+        "picard_vs_english": 0.321,
+        "picard_vs_iced_earl_grey": 0.3196,
+        "picard_vs_iced_green_tea": 0.2681,
+        "picard_vs_black_coffee": 0.2928,
+        "picard_vs_cold_water": 0.2799
+      },
+      "8": {
+        "picard_vs_english": 0.5822,
+        "picard_vs_iced_earl_grey": 0.4725,
+        "picard_vs_iced_green_tea": 0.3784,
+        "picard_vs_black_coffee": 0.2779,
+        "picard_vs_cold_water": 0.2233
+      },
+      "16": {
+        "picard_vs_english": 0.4692,
+        "picard_vs_iced_earl_grey": 0.4056,
+        "picard_vs_iced_green_tea": 0.3488,
+        "picard_vs_black_coffee": 0.3489,
+        "picard_vs_cold_water": 0.3109
+      },
+      "24": {
+        "picard_vs_english": 0.3211,
+        "picard_vs_iced_earl_grey": 0.241,
+        "picard_vs_iced_green_tea": 0.1855,
+        "picard_vs_black_coffee": 0.1519,
+        "picard_vs_cold_water": 0.1353
+      },
+      "32": {
+        "picard_vs_english": 0.4447,
+        "picard_vs_iced_earl_grey": 0.3798,
+        "picard_vs_iced_green_tea": 0.3536,
+        "picard_vs_black_coffee": 0.3556,
+        "picard_vs_cold_water": 0.1812
+      }
+    },
+    "dim_shapes": {
+      "Tea": {
+        "d_model": 4096,
+        "participation_ratio": 63.4,
+        "dims_gt_1sigma": 678,
+        "dims_gt_2sigma": 136,
+        "dims_gt_3sigma": 50,
+        "top_dims_for_50pct_energy": 83,
+        "top_dims_for_80pct_energy": 660
+      },
+      "Earl Grey": {
+        "d_model": 4096,
+        "participation_ratio": 89.4,
+        "dims_gt_1sigma": 827,
+        "dims_gt_2sigma": 136,
+        "dims_gt_3sigma": 40,
+        "top_dims_for_50pct_energy": 154,
+        "top_dims_for_80pct_energy": 830
+      },
+      "hot": {
+        "d_model": 4096,
+        "participation_ratio": 87.6,
+        "dims_gt_1sigma": 709,
+        "dims_gt_2sigma": 139,
+        "dims_gt_3sigma": 58,
+        "top_dims_for_50pct_energy": 100,
+        "top_dims_for_80pct_energy": 723
+      },
+      "Tea, Earl Grey, hot": {
+        "d_model": 4096,
+        "participation_ratio": 386.2,
+        "dims_gt_1sigma": 940,
+        "dims_gt_2sigma": 176,
+        "dims_gt_3sigma": 62,
+        "top_dims_for_50pct_energy": 232,
+        "top_dims_for_80pct_energy": 945
+      },
+      "Hot Earl Grey tea": {
+        "d_model": 4096,
+        "participation_ratio": 162.4,
+        "dims_gt_1sigma": 949,
+        "dims_gt_2sigma": 141,
+        "dims_gt_3sigma": 42,
+        "top_dims_for_50pct_energy": 235,
+        "top_dims_for_80pct_energy": 961
+      }
+    },
+    "composition": {
+      "cos_sum_vs_picard": 0.4028,
+      "cos_sum_vs_english": 0.5746,
+      "cos_tea_vs_picard": 0.2918,
+      "cos_earl_grey_vs_picard": 0.2563,
+      "cos_hot_vs_picard": 0.4085
+    },
+    "logit_lens": {
+      "mid": [
+        {
+          "token": "hot",
+          "prob": 0.0228
+        },
+        {
+          "token": "tea",
+          "prob": 0.0122
+        },
+        {
+          "token": "emperature",
+          "prob": 0.0063
+        },
+        {
+          "token": "temperature",
+          "prob": 0.0059
+        },
+        {
+          "token": "drink",
+          "prob": 0.0048
+        },
+        {
+          "token": "igua",
+          "prob": 0.0041
+        },
+        {
+          "token": "elligence",
+          "prob": 0.0035
+        },
+        {
+          "token": "drank",
+          "prob": 0.0029
+        },
+        {
+          "token": "fix",
+          "prob": 0.0025
+        },
+        {
+          "token": "FP",
+          "prob": 0.0021
+        }
+      ],
+      "late": [
+        {
+          "token": "hot",
+          "prob": 0.6481
+        },
+        {
+          "token": "tea",
+          "prob": 0.1058
+        },
+        {
+          "token": "Hot",
+          "prob": 0.0135
+        },
+        {
+          "token": "Hot",
+          "prob": 0.0079
+        },
+        {
+          "token": "hot",
+          "prob": 0.0077
+        },
+        {
+          "token": "ter",
+          "prob": 0.0068
+        },
+        {
+          "token": "damn",
+          "prob": 0.0048
+        },
+        {
+          "token": "bath",
+          "prob": 0.003
+        },
+        {
+          "token": "water",
+          "prob": 0.0023
+        },
+        {
+          "token": "warm",
+          "prob": 0.0019
+        }
+      ],
+      "final": [
+        {
+          "token": ".",
+          "prob": 0.2959
+        },
+        {
+          "token": "\u2026",
+          "prob": 0.1488
+        },
+        {
+          "token": ",",
+          "prob": 0.1159
+        },
+        {
+          "token": "\\n",
+          "prob": 0.0902
+        },
+        {
+          "token": "...",
+          "prob": 0.0748
+        },
+        {
+          "token": "\u2013",
+          "prob": 0.0275
+        },
+        {
+          "token": "!",
+          "prob": 0.0259
+        },
+        {
+          "token": "(",
+          "prob": 0.0157
+        },
+        {
+          "token": ";",
+          "prob": 0.0138
+        },
+        {
+          "token": "\u2026",
+          "prob": 0.013
+        }
+      ]
+    }
+  },
+  "cross_model_replicator": {
+    "svd_ms": 13701.1,
+    "qwen_picard_to_mistral_ranking": [
+      [
+        "Warm chamomile tea",
+        0.0922
+      ],
+      [
+        "Tea, Earl Grey, hot",
+        0.0919
+      ],
+      [
+        "Hot Earl Grey tea",
+        0.0848
+      ],
+      [
+        "Hot chocolate",
+        0.0747
+      ],
+      [
+        "Iced Earl Grey tea",
+        0.0641
+      ],
+      [
+        "Espresso shot",
+        0.0618
+      ],
+      [
+        "Iced green tea",
+        0.053
+      ],
+      [
+        "Sparkling lemonade",
+        0.0505
+      ]
+    ]
+  }
+}
