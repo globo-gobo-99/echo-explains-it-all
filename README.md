@@ -1,7 +1,7 @@
 # Echo Explains It All — Season 1, Episode 1: Neuralese 101
 
 > **Watch S01E01 Live on the Echo Broadcasting System (EBS):** [https://echo-broadcast.exe.xyz/](https://echo-broadcast.exe.xyz/)
-> **Companion Obsidian Publish Site:** [https://publish.obsidian.md/74f30504810501913be6631f90766852](https://publish.obsidian.md/74f30504810501913be6631f90766852)
+> **Companion Obsidian Publish Site:** [https://publish.obsidian.md/echo-explains-it-all](https://publish.obsidian.md/echo-explains-it-all)
 
 Welcome to the public companion repository for **Echo Explains It All — Ep. 01: Neuralese 101 (Chords, RF Buses & Plato's Key)**.
 
